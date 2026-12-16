@@ -1,0 +1,16 @@
+name = "elum-logistics"
+main = "src/index.js"
+compatibility_date = "2026-12-16"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "elum-logistics-db"
+database_id = "b92fc666-7f3c-41c9-b4f2-a94425e2c7a9"
+
+[vars]
+APP_NAME = "Elum Logistics"

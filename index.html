@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a33">
+  <meta name="description" content="Elum Logistics — reliable parcel delivery and shipment tracking.">
+  <title>Elum Logistics | Moving what matters</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">E</span><span>ELUM <b>LOGISTICS</b><small>MOVE WITH CONFIDENCE</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav" id="main-nav">
+    <a href="#home">Home</a><a href="#services">Services</a><a href="#track">Track shipment</a><a href="#how">How it works</a>
+    <button class="nav-login" id="open-auth">Log in</button><button class="btn btn-small" id="nav-order">Book a delivery ↗</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-image" role="img" aria-label="Modern logistics truck on a highway"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content reveal">
+    <p class="eyebrow"><span></span> LOGISTICS WITHOUT LIMITS</p>
+    <h1>Moving what<br>matters <em>most.</em></h1>
+    <p class="hero-copy">From your doorstep to the other side of the country, we make every delivery feel effortless.</p>
+    <div class="hero-actions"><button class="btn" id="hero-order">Send a package <span>↗</span></button><a class="btn btn-outline" href="#track">Track shipment</a></div>
+    <div class="hero-proof"><div><b>01</b><span>Reliable pickup</span></div><div><b>02</b><span>Live status updates</span></div><div><b>03</b><span>Careful delivery</span></div></div>
+  </div>
+  <div class="hero-side-label">ELUM LOGISTICS · NIGERIA</div>
+</section>
+
+<section class="trust-strip"><span>BUILT AROUND YOUR DELIVERY</span><span>● NATIONWIDE SERVICE</span><span>● CUSTOMER-FIRST SUPPORT</span><span>● TRACKABLE SHIPMENTS</span></section>
+
+<section class="section tracking-section" id="track">
+  <div class="section-heading"><p class="eyebrow blue">SHIPMENT VISIBILITY</p><h2>Your delivery,<br><em>in view.</em></h2><p>Enter your Elum tracking number to check the latest shipment status.</p></div>
+  <form class="track-form" id="track-form"><label for="tracking-code">TRACKING NUMBER</label><div class="track-input"><input id="tracking-code" placeholder="e.g. ELM-AB12CD34EF" autocomplete="off" required><button class="btn" type="submit">Track package ↗</button></div><p class="form-message" id="track-message" aria-live="polite"></p><div class="tracking-result" id="tracking-result" hidden></div></form>
+</section>
+
+<section class="section services-section" id="services">
+  <div class="section-top"><div><p class="eyebrow blue">WHAT WE MOVE</p><h2>Delivery that moves<br><em>with you.</em></h2></div><p class="section-intro">Flexible delivery options for individuals, growing businesses and teams that need things to arrive safely.</p></div>
+  <div class="service-grid">
+    <article class="service-card"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=85" alt="Organised packages in a logistics warehouse" loading="lazy"><div><span>01 / PARCELS</span><h3>Everyday delivery</h3><p>Send documents, gifts and parcels with clear updates from pickup to arrival.</p></div></article>
+    <article class="service-card"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1000&q=85" alt="Delivery truck transporting goods" loading="lazy"><div><span>02 / EXPRESS</span><h3>Express delivery</h3><p>For time-sensitive packages that need priority handling and a faster route.</p></div></article>
+    <article class="service-card"><img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1000&q=85" alt="Cargo and freight logistics" loading="lazy"><div><span>03 / BUSINESS</span><h3>Business logistics</h3><p>Dependable movement for stock, supplies and recurring business deliveries.</p></div></article>
+  </div>
+</section>
+
+<section class="wide-photo"><div class="wide-photo-bg"></div><div class="wide-photo-content"><p class="eyebrow">THE ELUM STANDARD</p><h2>Every package has<br>a destination. <em>We get it there.</em></h2><button class="btn" id="photo-order">Arrange a pickup ↗</button></div></section>
+
+<section class="section steps-section" id="how"><p class="eyebrow blue">SIMPLE FROM START TO FINISH</p><h2>Three steps.<br><em>One smooth journey.</em></h2><div class="steps-grid"><article><b>01</b><h3>Book your delivery</h3><p>Enter pickup, receiver and package details in a few simple steps.</p></article><article><b>02</b><h3>We collect & move</h3><p>Your shipment is recorded and its status can be checked using its tracking number.</p></article><article><b>03</b><h3>Delivered with care</h3><p>Follow progress until the package reaches its destination.</p></article></div></section>
+
+<section class="cta-band"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Let's get it moving.</h2></div><button class="btn btn-light" id="cta-order">Book a delivery ↗</button></section>
+</main>
+
+<footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">E</span><span>ELUM <b>LOGISTICS</b><small>MOVE WITH CONFIDENCE</small></span></a><p>Moving what matters, with care.</p><span>© <span id="year"></span> Elum Logistics. Demo platform.</span></footer>
+
+<div class="modal-backdrop" id="auth-modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-title"><button class="modal-close" data-close aria-label="Close">×</button><p class="eyebrow blue">YOUR ELUM ACCOUNT</p><h2 id="auth-title">Welcome back.</h2><div class="auth-tabs"><button class="active" data-auth-tab="login">Log in</button><button data-auth-tab="register">Create account</button></div><form id="auth-form"><div id="name-field" hidden><label for="auth-name">FULL NAME</label><input id="auth-name" autocomplete="name" minlength="2"></div><label for="auth-email">EMAIL ADDRESS</label><input id="auth-email" type="email" autocomplete="email" required><label for="auth-password">PASSWORD</label><input id="auth-password" type="password" minlength="10" autocomplete="current-password" required><button class="btn full-btn" type="submit" id="auth-submit">Log in ↗</button><p class="form-message" id="auth-message" aria-live="polite"></p></form></section></div>
+
+<div class="modal-backdrop" id="order-modal" hidden><section class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="order-title"><button class="modal-close" data-close aria-label="Close">×</button><p class="eyebrow blue">SHIPMENT REQUEST</p><h2 id="order-title">Book a delivery.</h2><p class="modal-intro">Sign in first to create and manage your shipment.</p><form id="order-form" class="order-form">
+<div class="form-section-title">SENDER DETAILS</div><label for="sender-name">Sender's full name</label><input id="sender-name" required maxlength="100"><label for="sender-phone">Sender's phone</label><input id="sender-phone" required maxlength="35" type="tel">
+<div class="form-section-title">RECEIVER DETAILS</div><label for="receiver-name">Receiver's full name</label><input id="receiver-name" required maxlength="100"><label for="receiver-phone">Receiver's phone</label><input id="receiver-phone" required maxlength="35" type="tel">
+<div class="form-section-title">ROUTE & PACKAGE</div><label for="pickup-address">Pickup address</label><textarea id="pickup-address" required maxlength="300"></textarea><label for="delivery-address">Delivery address</label><textarea id="delivery-address" required maxlength="300"></textarea><label for="package-type">Package type</label><select id="package-type"><option>Documents</option><option>Parcel</option><option>Electronics</option><option>Clothing</option><option>Business goods</option><option>Other</option></select><label for="package-description">Package description (optional)</label><textarea id="package-description" maxlength="500"></textarea><label for="delivery-speed">Delivery speed</label><select id="delivery-speed"><option value="standard">Standard (estimated 5 days)</option><option value="express">Express (estimated 2 days)</option></select><button class="btn full-btn" type="submit">Create shipment request ↗</button><p class="form-message" id="order-message" aria-live="polite"></p></form></section></div>
+
+<div class="dashboard" id="dashboard" hidden><div class="dashboard-panel"><button class="modal-close" id="close-dashboard" aria-label="Close">×</button><p class="eyebrow blue">CUSTOMER SPACE</p><h2 id="dashboard-greeting">Your deliveries.</h2><div class="dashboard-actions"><button class="btn" id="dashboard-order">New delivery ↗</button><button class="btn btn-outline-dark" id="logout-btn">Log out</button></div><div id="dashboard-list" class="dashboard-list"></div></div></div>
+<script src="/app.js" defer></script>
+</body></html>
