@@ -7,7 +7,7 @@
   <meta name="description" content="Elum Logistics — reliable parcel delivery and shipment tracking.">
   <title>Elum Logistics | Moving what matters</title>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="site-header">
@@ -66,5 +66,5 @@
 <div class="form-section-title">ROUTE & PACKAGE</div><label for="pickup-address">Pickup address</label><textarea id="pickup-address" required maxlength="300"></textarea><label for="delivery-address">Delivery address</label><textarea id="delivery-address" required maxlength="300"></textarea><label for="package-type">Package type</label><select id="package-type"><option>Documents</option><option>Parcel</option><option>Electronics</option><option>Clothing</option><option>Business goods</option><option>Other</option></select><label for="package-description">Package description (optional)</label><textarea id="package-description" maxlength="500"></textarea><label for="delivery-speed">Delivery speed</label><select id="delivery-speed"><option value="standard">Standard (estimated 5 days)</option><option value="express">Express (estimated 2 days)</option></select><button class="btn full-btn" type="submit">Create shipment request ↗</button><p class="form-message" id="order-message" aria-live="polite"></p></form></section></div>
 
 <div class="dashboard" id="dashboard" hidden><div class="dashboard-panel"><button class="modal-close" id="close-dashboard" aria-label="Close">×</button><p class="eyebrow blue">CUSTOMER SPACE</p><h2 id="dashboard-greeting">Your deliveries.</h2><div class="dashboard-actions"><button class="btn" id="dashboard-order">New delivery ↗</button><button class="btn btn-outline-dark" id="logout-btn">Log out</button></div><div id="dashboard-list" class="dashboard-list"></div></div></div>
-<script src="/app.js" defer></script>
+<script src="app.js" defer></script>
 </body></html>
